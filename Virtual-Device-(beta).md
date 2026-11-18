@@ -49,7 +49,7 @@ The device remembers its power state across Macro Deck restarts.
 Virtual MIDI ports are created using:
 
 - **macOS:** CoreMIDI
-- **Windows:** [[Windows MIDI Services](https://aka.ms/midi)](https://aka.ms/midi)
+- **Windows:** [Windows MIDI Services](https://github.com/microsoft/MIDI/releases)
 
 Each device uses a loopback MIDI port pair:
 
@@ -57,7 +57,7 @@ Each device uses a loopback MIDI port pair:
 - **`Router:` prefix:** The port used internally by the MIDI Router plugin.
 
 **Important:**
-- Windows MIDI Services must be installed to turn on the Virtual Device on Windows.
+- Windows MIDI Services ([Transport package](https://github.com/microsoft/MIDI/releases)) must be installed to turn on the Virtual Device on Windows.
 - The Virtual Device name must be different from the MIDI Router's own virtual port name.
 
 ## Exporting to Cubase / Nuendo
