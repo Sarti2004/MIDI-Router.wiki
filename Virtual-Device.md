@@ -25,7 +25,7 @@ All changes are saved automatically.
 
 ## Using the Virtual Device
 
-Create a folder on your Macro Deck and set its view to **MIDI Router mixer**.
+Create a folder on your Macro Deck and set its view to **Virtual MIDI Device**.
 
 Use the power button in the top-right corner to turn the mixer on or off.
 
